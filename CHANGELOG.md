@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Changed
+- Automatically merge ready PRs into `main` from writers using a project branch or their own fork. PRs from read-only contributors still need a maintainer to merge them.
+
 ## [0.9.0] - 2026-12-11
 
 ### Added
