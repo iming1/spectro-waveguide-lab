@@ -7,7 +7,7 @@
 | 目录 | 成员 | 技术栈 | 当前进展 / 亮点备注 |
 | :--- | :--- | :--- | :--- |
 | `entries/v1/` | Tanner | Vite + React 19 + TS + Canvas + Vitest | 已完成首版全功能赛马原型（课题四全部指标 + AR 衍射光波导拓展 + 单文件离线包） |
-| `entries/v2/` | | | |
+| `entries/v2/` | @zbeliever | HTML + JavaScript + Canvas + Three.js | 棱谱离线版，含双线分辨参数图、光源盲测、工程优化与 AR 光波导。待团队评审 |
 | `entries/v3/` | | | |
 | `entries/v4/` | | | |
 | 实验 / 报告 / 视频统筹 | | — | |
